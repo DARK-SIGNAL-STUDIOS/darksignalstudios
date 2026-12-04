@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DARK SIGNAL STUDIOS</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080a;--bg2:#0e1013;--tx:#d9dcdf;--mu:#8b9096;--ac:#b3202a;--ln:#1e2227;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px;height:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Inter,system-ui,sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 50%,#000 130%);z-index:5}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;letter-spacing:.04em;margin:0 0 .5em;line-height:1.1}
+h1{font-size:clamp(2.6rem,11vw,5.5rem)}h2{font-size:clamp(1.8rem,6vw,2.8rem)}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:rgba(7,8,10,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;letter-spacing:.18em;font-size:.95rem}
+nav{display:flex;gap:16px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+nav a:hover,nav a.on{color:var(--tx)}
+section{padding:72px 20px;max-width:960px;margin:0 auto}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative}
+.hero svg.big{width:120px;height:120px;margin-bottom:24px}
+.tag{color:var(--ac);letter-spacing:.3em;font-size:.72rem;text-transform:uppercase;margin-bottom:12px}
+.sub{color:var(--mu);max-width:540px;margin:0 auto 28px}
+.btn{display:inline-block;padding:12px 26px;border:1px solid var(--ac);color:var(--tx);letter-spacing:.14em;font-size:.78rem;text-transform:uppercase;transition:.3s}
+.btn:hover{background:var(--ac)}
+.flick{animation:fl 6s infinite}
+@keyframes fl{0%,92%,100%{opacity:1}93%{opacity:.4}94%{opacity:1}96%{opacity:.6}97%{opacity:1}}
+.pulse{animation:pu 3s ease-in-out infinite;transform-origin:center}
+@keyframes pu{0%,100%{opacity:.35}50%{opacity:1}}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--bg2);border:1px solid var(--ln);padding:22px}
+.card h3{font-size:1.3rem}.card p{color:var(--mu);margin:0;font-size:.95rem}
+.ph{border:1px dashed #3a4047;background:var(--bg2);min-height:170px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mu);padding:20px;font-size:.9rem}
+.concept{position:relative;border:1px solid var(--ln);overflow:hidden}
+.concept span{position:absolute;left:10px;bottom:8px;background:#000a;padding:3px 8px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+.news{border-left:2px solid var(--ac);padding:4px 0 4px 16px;margin-bottom:22px}
+.news time{font-size:.75rem;color:var(--mu);letter-spacing:.12em}
+.news h3{font-size:1.4rem;margin:2px 0}.news p{margin:0;color:var(--mu)}
+footer{border-top:1px solid var(--ln);padding:30px 20px;text-align:center;color:var(--mu);font-size:.8rem}
+.rv{opacity:0;transform:translateY(18px);transition:1s}.rv.in{opacity:1;transform:none}
+.view{display:none}.view.on{display:block}
+ul.ft{padding-left:18px;color:var(--mu)}ul.ft li{margin:4px 0}
+@media(max-width:560px){nav{gap:10px;font-size:.68rem}.logo span{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="lg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#b3202a" stroke-width="2"/><circle cx="50" cy="56" r="4" fill="#d9dcdf"/><path d="M50 56V30" stroke="#d9dcdf" stroke-width="2"/><path class="pulse" d="M36 44a20 20 0 0 1 0-28M64 44a20 20 0 0 0 0-28M26 52a34 34 0 0 1 0-44M74 52a34 34 0 0 0 0-44" fill="none" stroke="#b3202a" stroke-width="2.5" stroke-linecap="round" transform="translate(0 8)"/></symbol></defs></svg>
+
+<header>
+<a href="#home" class="logo"><svg width="30" height="30"><use href="#lg"/></svg><span>DARK SIGNAL STUDIOS</span></a>
+<nav><a href="#home" data-v="home">Studio</a><a href="#the-last-signal" data-v="the-last-signal">Gra</a><a href="#news" data-v="home">Newsy</a></nav>
+</header>
+
+<main>
+<div class="view" id="v-home">
+<section class="hero">
+<svg class="big"><use href="#lg"/></svg>
+<div class="tag">Niezależne studio gier</div>
+<h1 class="flick">DARK SIGNAL<br>STUDIOS</h1>
+<p class="sub">Tworzymy realistyczne horrory, w których najgorsze jest to, czego nie widać. Dopiero zaczynamy. Zapraszamy do śledzenia drogi od pomysłu do premiery.</p>
+<a class="btn" href="#the-last-signal">Poznaj THE LAST SIGNAL</a>
+</section>
+
+<section class="rv">
+<h2>O studiu</h2>
+<p style="color:var(--mu)">DARK SIGNAL STUDIOS to początkujące, niezależne studio gier. Stawiamy na atmosferę, ciszę i napięcie. Budujemy markę krok po kroku i pokazujemy powstawanie gier uczciwie: bez udawania, że coś już istnieje.</p>
+<div class="grid" style="margin-top:24px">
+<div class="card"><h3>Klimat</h3><p>Realistyczny horror, który buduje strach dźwiękiem, światłem i ciemnością.</p></div>
+<div class="card"><h3>Szczerość</h3><p>Pokazujemy tylko prawdziwe materiały. Concept art zawsze jest oznaczony.</p></div>
+<div class="card"><h3>Cel: Steam</h3><p>Chcemy ukończyć naszą pierwszą grę i wydać ją na Steam.</p></div>
+</div>
+</section>
+
+<section class="rv">
+<h2>Nasza pierwsza gra</h2>
+<div class="card" style="display:grid;gap:12px">
+<div class="tag" style="margin:0">W planach · Coming Soon</div>
+<h3 style="font-size:2rem">THE LAST SIGNAL</h3>
+<p>Realistyczny horror 3D z widokiem z pierwszej osoby. Tajemniczy sygnał radiowy prowadzi Cię do opuszczonej placówki w lesie.</p>
+<div><a class="btn" href="#the-last-signal">Zobacz projekt</a></div>
+</div>
+</section>
+
+<section id="news" class="rv">
+<h2>Aktualności</h2>
+<div id="newslist"></div>
+</section>
+</div>
+
+<div class="view" id="v-the-last-signal">
+<section class="hero" style="min-height:60vh">
+<div class="tag">Coming Soon · Projekt we wczesnej fazie</div>
+<h1 class="flick">THE LAST<br>SIGNAL</h1>
+<p class="sub">Realistyczny horror 3D z perspektywy pierwszej osoby. Jedna osoba, jedna placówka, jedno przesłanie, które nie powinno było zostać nadane.</p>
+<span class="btn">Gra w przygotowaniu</span>
+</section>
+
+<section class="rv">
+<h2>O czym jest gra</h2>
+<p style="color:var(--mu)">Otrzymujesz tajemniczy sygnał radiowy z opuszczonej placówki badawczej ukrytej w lesie. Na miejscu odkrywasz, że miejsce nie jest puste. Ślady eksperymentów, zagadkowe wiadomości i humanoidalna istota zmuszają Cię do odkrycia prawdy i znalezienia drogi ucieczki.</p>
+</section>
+
+<section class="rv">
+<h2>Planowane elementy gry</h2>
+<div class="grid">
+<div class="card"><h3>Latarka i bateria</h3><p>Światło to życie, a baterii zawsze brakuje.</p></div>
+<div class="card"><h3>Eksploracja</h3><p>Zbieraj przedmioty, otwieraj drzwi, czytaj notatki.</p></div>
+<div class="card"><h3>Zagadki</h3><p>Odkryj, co naprawdę działo się w placówce.</p></div>
+<div class="card"><h3>Ukrywanie się</h3><p>Nie zawsze da się walczyć. Czasem trzeba zniknąć.</p></div>
+<div class="card"><h3>Przeciwnik z AI</h3><p>Istota, która Cię szuka. Pościgi i momenty grozy.</p></div>
+</div>
+<p style="color:var(--mu);font-size:.85rem;margin-top:18px">Wszystko powyżej to plany. Lista może się zmienić podczas produkcji.</p>
+</section>
+
+<section class="rv">
+<h2>Informacje o projekcie</h2>
+<div class="card"><ul class="ft">
+<li>Gatunek: horror, widok FPP, gra jednoosobowa</li>
+<li>Długość rozgrywki: ok. 1–2 godziny (plan)</li>
+<li>Silnik: Unreal Engine 5</li>
+<li>Platforma docelowa: PC, Steam (plan)</li>
+<li>Status: faza pomysłu i planowania, produkcja jeszcze nie ruszyła</li>
+<li>Data premiery: nie ogłoszona</li>
+</ul></div>
+</section>
+
+<section class="rv">
+<h2>Atmosfera</h2>
+<div class="concept">
+<svg viewBox="0 0 400 200" width="100%" style="display:block" role="img" aria-label="Ilustracja koncepcyjna: las nocą">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07080a"/><stop offset="1" stop-color="#1a1f24"/></linearGradient></defs>
+<rect width="400" height="200" fill="url(#sk)"/>
+<circle cx="310" cy="45" r="14" fill="#cfd3d6" opacity=".55"/>
+<g fill="#050607"><path d="M0 200V120l14-40 10 38 12-60 12 62 14-45 12 50 14-70 14 72 12-40 14 52 12-66 12 64 16-48 12 40 14-76 12 78 12-46 14 50 12-30 10 30V200z"/><rect x="170" y="125" width="70" height="50"/><rect x="215" y="105" width="14" height="22"/></g>
+<rect x="190" y="140" width="10" height="12" fill="#b3202a" class="pulse"/>
+</svg>
+<span>Concept art · to nie jest gameplay</span>
+</div>
+</section>
+
+<section class="rv">
+<h2>Trailer i galeria</h2>
+<div class="grid">
+<div class="ph">Trailer<br>Pojawi się, gdy będzie prawdziwy materiał z gry.</div>
+<div class="ph">Galeria<br>Screeny z gry dodamy po stworzeniu pierwszych lokacji.</div>
+</div>
+</section>
+
+<section class="rv" style="text-align:center">
+<h2>Śledź projekt</h2>
+<p class="sub">Steam i media społecznościowe dodamy, gdy tylko powstaną.</p>
+<a class="btn" href="#home">Wróć do studia</a>
+</section>
+</div>
+</main>
+
+<footer>© <span id="yr"></span> DARK SIGNAL STUDIOS · Wszystkie prawa zastrzeżone</footer>
+
+<script>
+var NEWS=[
+{d:"2026-12-04",t:"Studio powstaje",p:"Zaczynamy budować DARK SIGNAL STUDIOS. Pierwszym projektem będzie THE LAST SIGNAL, horror FPP w Unreal Engine 5."}
+];
+(function(){
+document.getElementById("yr").textContent=new Date().getFullYear();
+var nl=document.getElementById("newslist");
+NEWS.forEach(function(n){var e=document.createElement("div");e.className="news";
+var t=document.createElement("time");t.textContent=n.d;var h=document.createElement("h3");h.textContent=n.t;var p=document.createElement("p");p.textContent=n.p;
+e.appendChild(t);e.appendChild(h);e.appendChild(p);nl.appendChild(e);});
+var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");}});},{threshold:.1}):null;
+function show(){
+var h=location.hash.replace("#","")||"home";var v=h==="the-last-signal"?"the-last-signal":"home";
+document.querySelectorAll(".view").forEach(function(e){e.classList.toggle("on",e.id==="v-"+v);});
+document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.dataset.v===v&&(h!=="news"?a.getAttribute("href")==="#"+v:a.getAttribute("href")==="#news"));});
+document.querySelectorAll(".view.on .rv").forEach(function(e){if(io){io.observe(e);}else{e.classList.add("in");}});
+if(h==="news"){var n=document.getElementById("news");if(n)n.scrollIntoView();}else{window.scrollTo(0,0);}
+}
+window.addEventListener("hashchange",show);show();
+})();
+</script>
+</body>
+</html>
